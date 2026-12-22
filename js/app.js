@@ -25,7 +25,7 @@ const DESTACADOS = {inicio: 1, peliculas: 1, series: 2, lista: 1};   // título 
 const DESTACADO_ID = DESTACADOS[PAGINA] || 1;
 const LISTA_INICIAL = [3, 7];    // Mi Lista de ejemplo la primera vez que se abre la app
 // Categorías en el orden en que aparecen como filas (Películas, Series y Mi Lista)
-const GENEROS = ['Acción', 'Ciencia ficción', 'Aventura', 'Thriller', 'Misterio', 'Drama', 'Comedia'];
+const GENEROS = ['Acción', 'Ciencia ficción', 'Aventura', 'Thriller', 'Misterio', 'Drama', 'Comedia', 'Animación', 'Fantasía'];
 
 const PERFILES = [
   {id:'lucia',    nombre:'Lucía',    color:'#10b981'},
