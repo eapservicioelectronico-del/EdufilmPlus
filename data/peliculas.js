@@ -43,5 +43,5 @@ window.EDUFILM.peliculas = [
   {id:26, titulo:'La gran aventura de Billy y Mandy contra el coco', tipo:'pelicula', anio:2007, duracion:'80 min',
    generos:['Animación','Comedia','Aventura','Fantasía'], tendencia:true, hue:160,
    sinopsis:'Tras perder sus poderes por culpa del Coco, Puro Hueso, Billy, Mandy e Irwin compiten contra él y sus piratas monstruosos para alcanzar la Mano del Terror antes de que domine el mundo.',
-   drive:'https://drive.google.com/file/d/1HMKu8hr-n97SmkkFqq4-5I8vWsayLffv/view?usp=drive_link'}
+   drive:'https://drive.google.com/file/d/1whFFFCORvNnV48sUFvJBbT30bzYyIQXW/view?usp=sharing'}
 ];
