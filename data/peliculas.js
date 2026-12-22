@@ -39,5 +39,9 @@ window.EDUFILM.peliculas = [
   {id:20, titulo:'Tinta y Cenizas', tipo:'pelicula', anio:2021, duracion:'1 h 58 min', generos:['Drama'], tendencia:false, hue:330,
    sinopsis:'Una escritora vuelve al pueblo que retrató en su novela y descubre que allí nadie se lo perdonó.'},
   {id:21, titulo:'Plan B para Dos', tipo:'pelicula', anio:2025, duracion:'1 h 33 min', generos:['Comedia','Aventura'], tendencia:false, hue:60,
-   sinopsis:'Una pareja pierde el vuelo de su luna de miel y improvisa la ruta más caótica posible.'}
+   sinopsis:'Una pareja pierde el vuelo de su luna de miel y improvisa la ruta más caótica posible.'},
+  {id:26, titulo:'La gran aventura de Billy y Mandy contra el coco', tipo:'pelicula', anio:2007, duracion:'80 min',
+   generos:['Animación','Comedia','Aventura','Fantasía'], tendencia:true, hue:160,
+   sinopsis:'Tras perder sus poderes por culpa del Coco, Puro Hueso, Billy, Mandy e Irwin compiten contra él y sus piratas monstruosos para alcanzar la Mano del Terror antes de que domine el mundo.',
+   drive:'https://drive.google.com/file/d/1HMKu8hr-n97SmkkFqq4-5I8vWsayLffv/view?usp=drive_link'}
 ];
